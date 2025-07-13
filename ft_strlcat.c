@@ -1,0 +1,38 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strlcat.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/07/13 22:28:12 by jkarippa          #+#    #+#             */
+/*   Updated: 2025/07/14 01:00:25 by jkarippa         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+unsigned long	ft_strlcat(char *dest, const char *src, unsigned long size)
+{
+	unsigned long	d;
+	unsigned long	s;
+	unsigned long	i;
+
+	d = 0;
+	s = 0;
+	while (d < size && dest[d])
+		d++;
+	while (src[s])
+		s++;
+	if (d == size)
+		return (size + s);
+	i = 0;
+	while (src[i] && (d + i + 1) < size)
+	{
+		dest[d + i] = src[i];
+		i++;
+	}
+	if (d + i < size)
+		dest[d + i] = '\0';
+	return (d + s);
+}
