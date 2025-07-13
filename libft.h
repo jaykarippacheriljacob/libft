@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 19:26:38 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 01:11:26 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/14 01:35:09 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,7 @@ int				ft_isalpha(int c);
 int				ft_isascii(int c);
 int				ft_isdigit(int c);
 int				ft_isprint(int c);
+char			*ft_itoa(int n);
 void			*ft_memchr(const void *s, int c, int n);
 int				ft_memcmp(const void *s1, const void *s2, unsigned long n);
 void			*ft_memcpy(void *dest, const void *src, unsigned long n);
