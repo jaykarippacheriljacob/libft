@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 19:26:38 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 21:36:35 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/13 21:48:52 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,4 +27,5 @@ int		ft_memcmp(const void *s1, const void *s2, unsigned long n);
 void	*ft_memcpy(void *dest, const void *src, unsigned long n);
 void	*ft_memmove(void *destination, const void *source, unsigned long n);
 char	*ft_strchr(const char *source, int c);
+char	*ft_strdup(const char *s1);
 #endif
