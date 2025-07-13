@@ -1,0 +1,41 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_memmove.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/07/13 21:10:03 by jkarippa          #+#    #+#             */
+/*   Updated: 2025/07/14 01:29:04 by jkarippa         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+// Reverse copy -> s<d && Foward copy -> s>d
+void	*ft_memmove(void *destination, const void *source, unsigned long n)
+{
+	unsigned char		*d;
+	const unsigned char	*s = (const unsigned char *)source;
+	unsigned long		i;
+
+	if (destination == NULL && source == NULL)
+		return (NULL);
+	d = (unsigned char *)destination;
+	if (s < d)
+	{
+		i = n;
+		while (i-- > 0)
+			d[i] = s[i];
+	}
+	else
+	{
+		i = 0;
+		while (i < n)
+		{
+			d[i] = s[i];
+			i++;
+		}
+	}
+	return (destination);
+}
