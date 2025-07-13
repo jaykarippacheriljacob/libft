@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 19:26:38 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 19:39:55 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/13 20:02:36 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,4 +16,5 @@
 
 void	ft_bzero(void *str, unsigned long n);
 int		ft_atoi(const char *str);
+void	*ft_calloc(unsigned long count, unsigned long size);
 #endif
