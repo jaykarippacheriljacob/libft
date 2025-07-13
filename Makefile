@@ -1,0 +1,27 @@
+# Defining the name of the library
+NAME	=	libft.a
+# Defining the compiler and flags
+CC	=	cc
+CFLAGS	=	-Wall	-Werror	-Wextra
+# Listing the source files
+SRC =	ft_bzero.c ft_atoi.c
+# Archive command
+AR	=	ar rcs
+# Conversion of the .c files to .o files
+OBJ	=	$(SRC:.c=.o)
+# Compile .c files into .o files
+%.o:	%.c
+	$(CC)	$(CFLAGS)	-c	$<	-o	$@
+# Setting the default rule for the make
+all: $(NAME)
+# Building libft.a from .o files
+$(NAME):	$(OBJ)
+	$(AR)	$(NAME)	$(OBJ)
+# Cleaning the object files
+clean:
+	rm	-f	$(OBJ)
+# Cleaning the library
+fclean: clean
+	rm	-f	$(NAME)
+# Rebuild remove the exisiting build files and rebuild everything
+re:	fclean all

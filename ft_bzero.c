@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 19:17:58 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 19:23:39 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/13 19:29:52 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,6 @@ void	ft_bzero(void *str, unsigned long n)
 
 	p = (unsigned char *)str;
 	i = 0;
-	while (i > n)
+	while (i < n)
 		p[i++] = 0;
 }
