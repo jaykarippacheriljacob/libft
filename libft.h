@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 19:26:38 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 21:48:52 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/13 22:08:27 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,21 @@
 # define LIBFT_H
 # include <stdlib.h>
 
-void	ft_bzero(void *str, unsigned long n);
-int		ft_atoi(const char *str);
-void	*ft_calloc(unsigned long count, unsigned long size);
-int		ft_isalnum(int c);
-int		ft_isalpha(int c);
-int		ft_isascii(int c);
-int		ft_isdigit(int c);
-int		ft_isprint(int c);
-void	*ft_memchr(const void *s, int c, int n);
-int		ft_memcmp(const void *s1, const void *s2, unsigned long n);
-void	*ft_memcpy(void *dest, const void *src, unsigned long n);
-void	*ft_memmove(void *destination, const void *source, unsigned long n);
-char	*ft_strchr(const char *source, int c);
-char	*ft_strdup(const char *s1);
+void			ft_bzero(void *str, unsigned long n);
+int				ft_atoi(const char *str);
+void			*ft_calloc(unsigned long count, unsigned long size);
+int				ft_isalnum(int c);
+int				ft_isalpha(int c);
+int				ft_isascii(int c);
+int				ft_isdigit(int c);
+int				ft_isprint(int c);
+void			*ft_memchr(const void *s, int c, int n);
+int				ft_memcmp(const void *s1, const void *s2, unsigned long n);
+void			*ft_memcpy(void *dest, const void *src, unsigned long n);
+void			*ft_memmove(void *destination, const void *source,
+					unsigned long n);
+char			*ft_strchr(const char *source, int c);
+char			*ft_strdup(const char *s1);
+char			*ft_strjoin(char const *s1, char const *s2);
+unsigned long	ft_strlen(char *s);
 #endif
