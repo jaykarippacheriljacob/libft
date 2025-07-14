@@ -4,7 +4,7 @@ NAME	=	libft.a
 # Defining the compiler and flags
 CC	=	cc
 CFLAGS	=	-Wall	-Werror	-Wextra
-# Listing the source files
+# List of the source files
 SRC =	ft_bzero.c ft_atoi.c ft_calloc.c ft_isalnum.c ft_isalpha.c \
 		ft_isascii.c ft_isdigit.c ft_isprint.c ft_memchr.c ft_memcmp.c \
 		ft_memcpy.c ft_memmove.c ft_strchr.c ft_strdup.c \
@@ -12,20 +12,27 @@ SRC =	ft_bzero.c ft_atoi.c ft_calloc.c ft_isalnum.c ft_isalpha.c \
 		ft_strrchr.c ft_tolower.c ft_toupper.c ft_itoa.c ft_memset.c \
 		ft_substr.c ft_strlcpy.c ft_strtrim.c ft_putchar_fd.c ft_putstr_fd.c \
 		ft_putendl_fd.c ft_putnbr_fd.c ft_strmapi.c ft_striteri.c ft_split.c
+# List of the bonus files
+BONUS = ft_lstsize_bonus.c ft_lstnew_bonus.c
 # Archive command
 AR	=	ar rcs
 # Conversion of the .c files to .o files
 OBJ	=	$(SRC:.c=.o)
+# Conversion of the bonus .c files to .o files
+OBJ_BONUS = $(BONUS:.c=.o)
 # Setting the default rule for the make
 all: $(NAME)
 # Building libft.a from .o files
 $(NAME):	$(OBJ)
 	$(AR)	$(NAME)	$(OBJ)
+# Rule to make lib using bonus functions
+bonus: $(OBJ) $(OBJ_BONUS)
+	$(AR) $(NAME) $(OBJ_BONUS)
 # Cleaning the object files
 clean:
-	rm	-f	$(OBJ)
+	rm	-f	$(OBJ) $(OBJ_BONUS)
 # Cleaning the library
 fclean: clean
-	rm	-f	$(NAME)
+	rm	-f	$(NAME) 
 # Rebuild remove the exisiting build files and rebuild everything
 re:	fclean all
