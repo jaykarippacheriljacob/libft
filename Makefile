@@ -1,3 +1,4 @@
+# You can place the rules in any order in the makefile
 # Defining the name of the library
 NAME	=	libft.a
 # Defining the compiler and flags
@@ -10,14 +11,11 @@ SRC =	ft_bzero.c ft_atoi.c ft_calloc.c ft_isalnum.c ft_isalpha.c \
 		ft_strlen.c ft_strjoin.c ft_strlcat.c ft_strncmp.c ft_strnstr.c \
 		ft_strrchr.c ft_tolower.c ft_toupper.c ft_itoa.c ft_memset.c \
 		ft_substr.c ft_strlcpy.c ft_strtrim.c ft_putchar_fd.c ft_putstr_fd.c \
-		ft_putendl_fd.c ft_putnbr_fd.c ft_strmapi.c ft_striteri.c
+		ft_putendl_fd.c ft_putnbr_fd.c ft_strmapi.c ft_striteri.c ft_split.c
 # Archive command
 AR	=	ar rcs
 # Conversion of the .c files to .o files
 OBJ	=	$(SRC:.c=.o)
-# Compile .c files into .o files
-%.o:	%.c
-	$(CC)	$(CFLAGS)	-c	$<	-o	$@
 # Setting the default rule for the make
 all: $(NAME)
 # Building libft.a from .o files
