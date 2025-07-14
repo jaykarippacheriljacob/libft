@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 19:26:38 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 21:31:37 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/14 21:49:01 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,8 +21,9 @@ typedef struct s_list
 	struct s_list	*next;
 }					t_list;
 
-int					ft_lstsize(t_list *lst);
+void				ft_lstadd_front(t_list **lst, t_list *new);
 t_list				*ft_lstnew(void *content);
+int					ft_lstsize(t_list *lst);
 void				ft_bzero(void *str, unsigned long n);
 int					ft_atoi(const char *str);
 void				*ft_calloc(unsigned long count, unsigned long size);
