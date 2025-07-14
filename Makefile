@@ -14,7 +14,7 @@ SRC =	ft_bzero.c ft_atoi.c ft_calloc.c ft_isalnum.c ft_isalpha.c \
 		ft_putendl_fd.c ft_putnbr_fd.c ft_strmapi.c ft_striteri.c ft_split.c
 # List of the bonus files
 BONUS = ft_lstsize_bonus.c ft_lstnew_bonus.c ft_lstadd_front_bonus.c ft_lstlast_bonus.c \
-		ft_lstadd_back_bonus.c ft_lstdelone_bonus.c
+		ft_lstadd_back_bonus.c ft_lstdelone_bonus.c ft_lstclear_bonus.c
 # Archive command
 AR	=	ar rcs
 # Conversion of the .c files to .o files
