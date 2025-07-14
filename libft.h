@@ -6,13 +6,14 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 19:26:38 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 13:43:01 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/14 13:54:23 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 # include <stdlib.h>
+# include <unistd.h>
 
 void			ft_bzero(void *str, unsigned long n);
 int				ft_atoi(const char *str);
@@ -29,6 +30,7 @@ void			*ft_memcpy(void *dest, const void *src, unsigned long n);
 void			*ft_memmove(void *destination, const void *source,
 					unsigned long n);
 void			*ft_memset(void *str, int c, unsigned long n);
+void			ft_putchar_fd(char c, int fd);
 char			*ft_strchr(const char *source, int c);
 char			*ft_strdup(const char *s1);
 char			*ft_strjoin(char const *s1, char const *s2);
