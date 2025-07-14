@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 19:26:38 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 12:20:05 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/14 13:43:01 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,8 @@ int				ft_strncmp(const char *s1, const char *s2, unsigned long n);
 char			*ft_strnstr(const char *h, const char *n, unsigned long len);
 char			*ft_strrchr(const char *source, int c);
 char			*ft_strtrim(char const *s1, char const *set);
-char			*ft_substr(char const *s, unsigned int start, size_t len);
+char			*ft_substr(char const *s, unsigned int start,
+					unsigned long len);
 int				ft_tolower(int c);
 int				ft_toupper(int c);
 #endif
