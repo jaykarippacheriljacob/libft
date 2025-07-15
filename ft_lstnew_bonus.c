@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 21:26:21 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 21:35:56 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 10:49:20 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// This function should work even if the content is NULL.
 t_list	*ft_lstnew(void *content)
 {
 	t_list	*current;
