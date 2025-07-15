@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 14:05:33 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 14:12:31 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 14:53:56 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The function adds a new line to the end of the file.
 void	ft_putendl_fd(char *s, int fd)
 {
 	int		byteswritten;
