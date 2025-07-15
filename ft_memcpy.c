@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 20:53:59 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/15 14:40:21 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:17:35 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 // The function copies the source string to the destination string without
 // checking for overlap.
-void	*ft_memcpy(void *dest, const void *src, unsigned long n)
+void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
 	unsigned char		*d;
 	const unsigned char	*s = (const unsigned char *)src;

@@ -6,15 +6,15 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 00:14:24 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/15 15:58:17 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:23:28 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-// The funciton finds the first occurance of the word needle inside the 
+// The funciton finds the first occurance of the word needle inside the
 // haystack.
-char	*ft_strnstr(const char *h, const char *n, unsigned long len)
+char	*ft_strnstr(const char *h, const char *n, size_t len)
 {
 	unsigned long	i;
 	unsigned long	j;

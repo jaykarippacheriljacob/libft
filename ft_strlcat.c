@@ -6,14 +6,14 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 22:28:12 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/15 15:32:53 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:28:35 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
 // The function basically joins the second string to the first string.
-unsigned long	ft_strlcat(char *dest, const char *src, unsigned long size)
+size_t	ft_strlcat(char *dest, const char *src, size_t size)
 {
 	unsigned long	d;
 	unsigned long	s;

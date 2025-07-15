@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 21:10:03 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/15 14:44:27 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:18:47 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 // It copies from source to destination but avoids overlap without using buffer.
 // Reverse copy -> s<d && Foward copy -> s>d
-void	*ft_memmove(void *destination, const void *source, unsigned long n)
+void	*ft_memmove(void *destination, const void *source, size_t n)
 {
 	unsigned char		*d;
 	const unsigned char	*s = (const unsigned char *)source;

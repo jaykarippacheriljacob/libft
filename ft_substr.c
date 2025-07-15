@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 02:02:49 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/15 16:01:05 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:24:19 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 // different memory allocation.
 // Resolved the problem where if start = null is sent it allocates 1 byte
 // and saves '\0'.
-char	*ft_substr(char const *s, unsigned int start, unsigned long len)
+char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	unsigned int	i;
 	char			*new;

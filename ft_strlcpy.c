@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 11:52:27 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 12:12:29 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:29:33 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 // Note: Here the size is either the destination buffer or should be less than
 // the destination buffer to avoid any sedmentation errors
-unsigned long	ft_strlcpy(char *dest, const char *src, unsigned long size)
+size_t	ft_strlcpy(char *dest, const char *src, size_t size)
 {
 	unsigned long	i;
 	unsigned long	len;

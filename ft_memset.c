@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 01:56:55 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/15 14:51:01 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:19:24 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 // Sets the n blocks from the start of the adress of the pointer to
 // provided character.
-void	*ft_memset(void *str, int c, unsigned long n)
+void	*ft_memset(void *str, int c, size_t n)
 {
 	unsigned char	*p;
 	unsigned long	i;
