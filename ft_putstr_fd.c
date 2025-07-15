@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 14:00:11 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 14:02:38 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:05:36 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The function inserts a string to the file named fd.
 void	ft_putstr_fd(char *s, int fd)
 {
 	int	byteswritten;
