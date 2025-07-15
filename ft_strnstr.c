@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 00:14:24 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/15 12:03:30 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:52:06 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The funciton finds the first occurance of the word needle inside the haystack.
 char	*ft_strnstr(const char *h, const char *n, unsigned long len)
 {
 	unsigned long	i;
