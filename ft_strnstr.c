@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 00:14:24 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 00:30:25 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 12:03:30 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,10 +17,9 @@ char	*ft_strnstr(const char *h, const char *n, unsigned long len)
 	unsigned long	i;
 	unsigned long	j;
 
-	if (!h)
+	if (!h && len == 0)
 	{
-		if (n == 0)
-			return (NULL);
+		return (NULL);
 	}
 	i = 0;
 	if (n[i] == 0)
