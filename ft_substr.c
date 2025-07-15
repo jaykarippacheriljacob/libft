@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 02:02:49 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 13:19:46 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:01:05 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// Copies a substring from the source string of size len
 // To get rid of the malloc error altered the function to have
 // different memory allocation.
 // Resolved the problem where if start = null is sent it allocates 1 byte
