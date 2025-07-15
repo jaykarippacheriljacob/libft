@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 21:47:48 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 21:48:21 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:23:14 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// Create a new duplicate string using memory allocation.
 char	*ft_strdup(const char *s1)
 {
 	unsigned int	i;
