@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 20:18:26 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 20:20:51 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 13:46:58 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// Checks if the ASCII is a letter.
 int	ft_isalpha(int c)
 {
 	int	value;
