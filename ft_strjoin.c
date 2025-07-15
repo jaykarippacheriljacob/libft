@@ -6,12 +6,14 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 21:52:19 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 22:26:10 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:31:05 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The function joins 2 strings together to a new string and writes it to a new
+// string.
 char	*ft_strjoin(char const *s1, char const *s2)
 {
 	unsigned long	count_s1;
