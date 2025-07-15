@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 21:58:47 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 22:06:06 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:34:33 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The function counts the number of characters in the provided string.
 unsigned long	ft_strlen(const char *s)
 {
 	unsigned long	count;
