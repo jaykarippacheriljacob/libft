@@ -1,5 +1,5 @@
 # You can place the rules in any order in the makefile
-# Defining the name of the library
+# Defining the name of the library -> the TARGET
 NAME	=	libft.a
 # Defining the compiler and flags
 CC	=	cc
@@ -17,17 +17,21 @@ BONUS = ft_lstsize_bonus.c ft_lstnew_bonus.c ft_lstadd_front_bonus.c ft_lstlast_
 		ft_lstadd_back_bonus.c ft_lstdelone_bonus.c ft_lstclear_bonus.c \
 		ft_lstiter_bonus.c ft_lstmap_bonus.c
 # Archive command
+# 'ar'-> creates a static library
+# 'rcs'-> flags are used with the “ar” command to replace or add 
+#         files to the archive, create the archive if it doesn't
+#         exist, and write an index into the archive for faster searches.
 AR	=	ar rcs
 # Conversion of the .c files to .o files
 OBJ	=	$(SRC:.c=.o)
 # Conversion of the bonus .c files to .o files
 OBJ_BONUS = $(BONUS:.c=.o)
 # Setting the default rule for the make
-# Here in the below command OBJ is a dependency which if changed the entire command is re-run
-# Dependencies are put inside '$()'
-all: $(OBJ)
+all: $(NAME)
+# Rule to make libft.a using the mandatory functions 
+$(NAME): $(OBJ)
 	$(AR)	$(NAME)	$(OBJ)
-# Rule to make lib using bonus functions
+# Rule to make libft.a using bonus functions
 bonus: $(OBJ) $(OBJ_BONUS)
 	$(AR) $(NAME) $(OBJ_BONUS) $(OBJ)
 # Cleaning the object files
