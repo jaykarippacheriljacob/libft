@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 00:32:51 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 00:35:54 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:54:46 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The function find the last occurrence of a character in a string.
 char	*ft_strrchr(const char *source, int c)
 {
 	unsigned int	i;
