@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 19:59:05 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 20:13:01 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 13:41:12 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// To allocate memory of size and allocate it with zero bytes.
 void	*ft_calloc(unsigned long count, unsigned long size)
 {
 	void			*ptr;
