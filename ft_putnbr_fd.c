@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 14:14:51 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 15:35:20 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 14:58:06 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ void	itoa_write(long n, int fd)
 	c = (n % 10) + '0';
 	write(fd, &c, 1);
 }
-
+// Function writes the number as character to the file fd.
 void	ft_putnbr_fd(int n, int fd)
 {
 	itoa_write((long)n, fd);
