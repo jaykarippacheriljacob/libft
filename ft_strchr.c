@@ -6,12 +6,14 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 21:35:28 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 21:35:57 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:20:28 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The function returns a new pointer for the string source when it finds
+// the first character c.
 char	*ft_strchr(const char *source, int c)
 {
 	unsigned int	i;
