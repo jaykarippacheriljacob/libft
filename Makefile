@@ -23,13 +23,13 @@ OBJ	=	$(SRC:.c=.o)
 # Conversion of the bonus .c files to .o files
 OBJ_BONUS = $(BONUS:.c=.o)
 # Setting the default rule for the make
-all: $(NAME)
-# Building libft.a from .o files
-$(NAME):	$(OBJ)
+# Here in the below command OBJ is a dependency which if changed the entire command is re-run
+# Dependencies are put inside '$()'
+all: $(OBJ)
 	$(AR)	$(NAME)	$(OBJ)
 # Rule to make lib using bonus functions
 bonus: $(OBJ) $(OBJ_BONUS)
-	$(AR) $(NAME) $(OBJ_BONUS)
+	$(AR) $(NAME) $(OBJ_BONUS) $(OBJ)
 # Cleaning the object files
 clean:
 	rm	-f	$(OBJ) $(OBJ_BONUS)
