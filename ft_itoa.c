@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 01:32:16 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 01:55:09 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 13:53:46 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// A helper function to help count the number of digits in the integer
 static int	count_digits(int n)
 {
 	int		len;
@@ -32,6 +33,7 @@ static int	count_digits(int n)
 	return (len);
 }
 
+// function that creates a string out of the integer provided
 char	*ft_itoa(int n)
 {
 	int		len;
