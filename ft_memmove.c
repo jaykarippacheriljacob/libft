@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 21:10:03 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 01:29:04 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 14:44:27 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// It copies from source to destination but avoids overlap without using buffer.
 // Reverse copy -> s<d && Foward copy -> s>d
 void	*ft_memmove(void *destination, const void *source, unsigned long n)
 {
