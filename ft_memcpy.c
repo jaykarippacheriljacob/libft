@@ -6,12 +6,14 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 20:53:59 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/13 21:05:16 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 14:40:21 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The function copies the source string to the destination string without
+// checking for overlap.
 void	*ft_memcpy(void *dest, const void *src, unsigned long n)
 {
 	unsigned char		*d;

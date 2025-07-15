@@ -6,14 +6,14 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 20:45:56 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/15 14:37:56 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 14:39:31 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
 // The function basically compares the 2 strings provided and returns the ascii
-// difference if strings differ.
+// difference if strings differ for size 'n'.
 int	ft_memcmp(const void *s1, const void *s2, unsigned long n)
 {
 	const unsigned char	*a = (const unsigned char *)s1;
