@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 01:12:50 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 01:12:54 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:02:15 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// Convert to upper case
 int	ft_toupper(int c)
 {
 	if (c > 96 && c < 123)

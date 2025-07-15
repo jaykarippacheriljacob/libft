@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 01:05:05 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 01:09:22 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 16:01:54 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// Convert to lower case
 int	ft_tolower(int c)
 {
 	if (c > 64 && c < 91)
