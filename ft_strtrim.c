@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 00:38:26 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 13:04:51 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:57:18 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,6 +24,9 @@ static int	is_in_set(const char c, const char *set)
 	return (0);
 }
 
+// The function basically trims of the characters provided in a set from
+// the source string and retruns a new trimmed source string in a new 
+// pointer.
 char	*ft_strtrim(const char *s1, const char *set)
 {
 	unsigned long	start;
