@@ -6,12 +6,13 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/13 23:54:55 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 00:10:12 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:43:31 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The funciton compares 'n' size characters from the strings provided.
 int	ft_strncmp(const char *s1, const char *s2, unsigned long n)
 {
 	unsigned long	i;
