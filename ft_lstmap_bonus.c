@@ -6,12 +6,14 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/15 00:01:54 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/15 10:58:34 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 14:24:57 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+// The function creates a new list with the list provided and manupulated by the
+// function provided. However it will delete the list if it comes across NULL.
 // Added a new line to check if the content to be inserted is NULL or not!
 // Due to the memory leak that arised from lstmap execution.
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
