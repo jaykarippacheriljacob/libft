@@ -6,7 +6,7 @@
 /*   By: jkarippa <jkarippa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/14 16:20:13 by jkarippa          #+#    #+#             */
-/*   Updated: 2025/07/14 20:21:32 by jkarippa         ###   ########.fr       */
+/*   Updated: 2025/07/15 15:07:44 by jkarippa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,6 +70,8 @@ static int	alloc_check(char **split, unsigned long i)
 		return (0);
 }
 
+// The function splits the provided string to different
+// words based on the delimiter provided by the user.
 char	**ft_split(char const *s, char c)
 {
 	char			**split;
